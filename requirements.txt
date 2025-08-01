@@ -2,7 +2,7 @@ streamlit
 pandas
 google-generativeai
 sentence-transformers
-pinecone-client
+pinecone
 numpy
 reportlab
 PyPDF2
