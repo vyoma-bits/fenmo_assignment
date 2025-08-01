@@ -1,0 +1,9 @@
+streamlit
+pandas
+google-generativeai
+sentence-transformers
+pinecone-client
+numpy
+reportlab
+PyPDF2
+python-dotenv
